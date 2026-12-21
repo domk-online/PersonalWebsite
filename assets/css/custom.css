@@ -1,0 +1,94 @@
+/* Homepage profile spacing and Recent alignment. */
+#main-content > article.flex.flex-col.items-center.justify-center.text-center {
+  width: min(calc(100% + 12rem), calc(100vw - 3rem));
+  margin-inline: auto;
+  padding-block: clamp(3rem, 8vh, 6rem) clamp(2.5rem, 7vh, 5rem);
+}
+
+#main-content > article.flex.flex-col.items-center.justify-center.text-center > header {
+  gap: 0.65rem;
+  margin-bottom: 0;
+}
+
+#main-content > article.flex.flex-col.items-center.justify-center.text-center > header > img {
+  width: 10rem;
+  height: 10rem;
+  margin-bottom: 0.5rem;
+}
+
+#main-content > article.flex.flex-col.items-center.justify-center.text-center > header > h1 {
+  margin-block: 0.25rem;
+  line-height: 1.15;
+}
+
+#main-content > article.flex.flex-col.items-center.justify-center.text-center > header > h2 {
+  max-width: 56rem;
+  line-height: 1.5;
+}
+
+#main-content > article.flex.flex-col.items-center.justify-center.text-center > header > div {
+  margin-top: 0.75rem;
+}
+
+#main-content > article.flex.flex-col.items-center.justify-center.text-center + section {
+  width: min(calc(100% + 12rem), calc(100vw - 3rem));
+  margin: 4rem auto 0;
+  padding-left: clamp(1rem, 5vw, 6rem);
+  padding-bottom: 2rem;
+}
+
+#main-content > article.flex.flex-col.items-center.justify-center.text-center + section > h2 {
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 640px) {
+  #main-content > article.flex.flex-col.items-center.justify-center.text-center {
+    width: 100%;
+    padding-block: 2rem 2.5rem;
+  }
+
+  #main-content > article.flex.flex-col.items-center.justify-center.text-center + section {
+    width: 100%;
+    margin-top: 3rem;
+    padding-left: 0;
+  }
+}
+
+/* Site Settings appearance preference control */
+.appearance-storage-setting {
+  margin: 1.5rem 0;
+  padding: 1rem 1.15rem;
+  border: 1px solid rgb(var(--color-neutral-300) / 0.75);
+  border-radius: 0.75rem;
+  background: rgb(var(--color-neutral-100) / 0.45);
+}
+
+.dark .appearance-storage-setting {
+  border-color: rgb(var(--color-neutral-700) / 0.85);
+  background: rgb(var(--color-neutral-800) / 0.55);
+}
+
+.appearance-storage-setting label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.appearance-storage-setting input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: rgb(var(--color-primary-500));
+}
+
+.appearance-storage-setting p {
+  margin: 0.55rem 0 0 1.65rem;
+  color: rgb(var(--color-neutral-500));
+  font-size: 0.9rem;
+}
+
+.dark .appearance-storage-setting p {
+  color: rgb(var(--color-neutral-400));
+}
